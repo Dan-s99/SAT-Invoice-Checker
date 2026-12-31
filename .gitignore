@@ -1,0 +1,6 @@
+/private/
+*.key
+*.cer
+.env
+*.log
+/3_Files/*.zip

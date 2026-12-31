@@ -1,0 +1,4 @@
+# Preserve PDF offsets and the signed PHP archive on Windows checkouts.
+*.pdf binary
+*.phar binary
+*.png binary
